@@ -24,7 +24,7 @@ Java 콘솔 기반 핸드메이드 액세서리 쇼핑몰 시뮬레이션입니�
 ## 📦 사용 방법
 1. GitHub에서 프로젝트 클론
 ```bash
-git clone https://github.com/yourusername/MiniCraft.git
+https://github.com/ayefgu/MiniCraft.git
 ```
 2. `src` 디렉토리 내에서 Java 실행
 
