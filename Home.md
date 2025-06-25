@@ -40,8 +40,11 @@ java a.MiniCraftConsoleApp
 
 ---
 
-## 📜 요구사항 명세서
-`요구사항명세서.xlsx` 파일 참고
+## 📄 요구사항 명세서 (Specification of Requirements)
+
+요구사항 명세서는 아래의 파일에서 확인할 수 있습니다:
+
+🔗 [요구사항명세서.xlsx 다운로드](./요구사항명세서.xlsx)
 
 ---
 
