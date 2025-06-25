@@ -10,6 +10,9 @@ Java 콘솔 기반 핸드메이드 액세서리 쇼핑몰 시뮬레이션입니�
 - 주문하기 (배송정보 입력, 주문내역 저장)
 - 리뷰 작성 (구매한 사용자만 가능)
 
+## ▶️ 데모 영상
+👉 [YouTube에서 보기](https://youtu.be/jAmnh8wx4t0?si=-gZTWtRAcg9psJxk)
+
 ## 📁 프로젝트 구조
 - `MiniCraftConsoleApp.java` – 메인 실행 클래스
 - `Product.java` – 상품 클래스
