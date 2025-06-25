@@ -48,6 +48,16 @@ java a.MiniCraftConsoleApp
 
 ---
 
+## 🧬 클래스 다이어그램 (UML)
+
+아래는 MiniCraft의 클래스 구조를 설명하는 다이어그램입니다:
+
+![클래스 다이어그램](./MiniCraft_ClassDiagram.jpeg)
+
+> ※ `MiniCraft_ClassDiagram.jpeg` 파일을 GitHub 저장소에 함께 업로드하세요.
+
+-—-
+
 ## 🧑‍💻 개발자
 - 이름: [Yulbasalieva Feruza]
 - 연락: [feya.yu723@gmail.com]
